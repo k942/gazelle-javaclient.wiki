@@ -1,8 +1,8 @@
 Welcome to the gazelle-javaclient wiki!
 
-# Pre-info
-A request takes less than a second.
-The rule is "no more than 5 requests every 10 seconds".
+# Info
+- A request takes less than a second.
+- The rule is "no more than 5 requests every 10 seconds".
 
 # The heartbeat hurts
 - Each request increment by one the nbRequest counter.
@@ -30,8 +30,8 @@ r   r   r   r   r
 # The perfect match
 - A counter of nbRequest.
 - A lastReset variable (initialized to zero) which preserves the lastTime nbRequest was set to zero.
-- If nbRequest >= 5 the program waits.
 - If durationSinceLastReset > 10s, nbRequest is set to zero and lastReset is set to now.
+- If nbRequest >= 5 the program waits.
 ```
 0                   10                  20       [seconds]
 | . . . . . . . . . | . . . . . . . . . | . . .     heartbeat for scale
