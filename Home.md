@@ -32,9 +32,11 @@ r   r   r   r   r
 - If nbRequest >= 5 the program waits.
 - If durationSinceLastRequest > 10s, nbRequest is set to zero.
 ```
-0                   10                    [seconds]
-| . . . . . . . . . | . . . . . . . . . | . . .     heartbeat 
-              r r r   r r                     r
-              | . . . . . | . . . . . . . . . |     perfect match      
-              0           6                   16 [seconds]      
+0                   10                  20       [seconds]
+| . . . . . . . . . | . . . . . . . . . | . . .     heartbeat for scale
+              r r r   r r                   r  
+              | . . . . . | . . . . . . . . |           
+              0           6                 15 [seconds]   
+                        | . . . . . . . . . |
+                        0                   10 [seconds]  
 ```
