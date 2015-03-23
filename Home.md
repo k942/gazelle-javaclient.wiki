@@ -23,7 +23,7 @@ The rule is "no more than 5 requests every 10 seconds".
 - ???
 - Enjoy the delay.
 ```
-0                   10s                   [seconds] 
+0                   10                    [seconds] 
 | . . . . . . . . . | . . . . . . . . . |
 r   r   r   r   r  
 ```
