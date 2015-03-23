@@ -9,7 +9,7 @@ Welcome to the gazelle-javaclient wiki!
 - A scheduled task reset to zero nbRequest counter every 10 seconds.
 - If nbRequest >= 5 the program waits.
 - ???
-- Lets 6 requests happens in 6s. 
+- Lets 6 requests happen in 6s. 
 ```
 0                   10                    [seconds]
 | . . . . . . . . . | . . . . . . . . . |
