@@ -19,7 +19,7 @@ The rule is "no more than 5 requests every 10 seconds".
 ```
 # Do you even math
 - We know math (or do we?) thus: 5 r (requests) / 10 s (seconds) = 1 r / 2 s
-- If durationSinceLastRequest > 2s, the program waits
+- If durationSinceLastRequest < 2s, the program waits
 - ???
 - Enjoy the delay.
 ```
