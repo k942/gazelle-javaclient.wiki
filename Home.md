@@ -4,7 +4,7 @@ Welcome to the gazelle-javaclient wiki!
 A request takes less than a second.
 The rule is "no more than 5 requests every 10 seconds".
 
-# The heartbeat hurts.
+# The heartbeat hurts
 - Each request increment by one the nbRequest counter.
 - A scheduled task reset to zero nbRequest counter every 10 seconds.
 - If nbRequest >= 5 the program waits.
