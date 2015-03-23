@@ -29,7 +29,7 @@ r   r       r   r       r       r   r   r
 ```
 # The perfect match
 - A counter of nbRequest.
-- A lastReset variable (initialized to zero) which preserves the lastTime nbRequest was set to zero.
+- A lastReset variable (initialized to zero) which preserves the last time when nbRequest was set to zero.
 - If durationSinceLastReset > 10s, nbRequest is set to zero and lastReset is set to now.
 - If nbRequest >= 5 the program waits.
 ```
