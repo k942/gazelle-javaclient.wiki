@@ -28,15 +28,14 @@ The rule is "no more than 5 requests every 10 seconds".
 r   r   r   r   r  
 ```
 # The perfect match
-- A counter of nbRequest
+- A counter of nbRequest.
+- A lastReset variable (initialized to zero) which preserves the lastTime nbRequest was set to zero.
 - If nbRequest >= 5 the program waits.
-- If durationSinceLastRequest > 10s, nbRequest is set to zero.
+- If durationSinceLastReset > 10s, nbRequest is set to zero and lastReset is set to now.
 ```
 0                   10                  20       [seconds]
 | . . . . . . . . . | . . . . . . . . . | . . .     heartbeat for scale
-              r r r   r r                   r  
-              | . . . . . | . . . . . . . . |           
-              0           6                 15 [seconds]   
-                        | . . . . . . . . . |
-                        0                   10 [seconds]  
+              r r r   r r         r   
+              | . . . . . . . . . |
+              0                   10             [seconds]  
 ```
