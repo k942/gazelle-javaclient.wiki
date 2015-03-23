@@ -13,7 +13,7 @@ Welcome to the gazelle-javaclient wiki!
 ```
 0                   10                    [seconds]
 | . . . . . . . . . | . . . . . . . . . |
-              r r r   r r r
+    r         r r r   r r r   r
               | . . . . . |             
               0           6               [seconds]          
 ```
@@ -25,7 +25,7 @@ Welcome to the gazelle-javaclient wiki!
 ```
 0                   10                    [seconds] 
 | . . . . . . . . . | . . . . . . . . . |
-r   r   r   r   r  
+r   r       r   r       r       r   r   r  
 ```
 # The perfect match
 - A counter of nbRequest.
