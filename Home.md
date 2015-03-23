@@ -13,7 +13,7 @@ The rule is "no more than 5 requests every 10 seconds".
 ```
 0                   10                    [seconds]
 | . . . . . . . . . | . . . . . . . . . |
-              r r r r r r r
+              r r r   r r r
               | . . . . . |             
               0           6               [seconds]          
 ```
