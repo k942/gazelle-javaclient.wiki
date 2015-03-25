@@ -13,7 +13,7 @@ Welcome to the gazelle-javaclient wiki!
 ```
 0                   10                    [seconds]
 | . . . . . . . . . | . . . . . . . . . |
-    r         r r r   r r r   r
+    r         r r r   r r r               (r=request)
               | . . . . . |             
               0           6               [seconds]          
 ```
@@ -25,7 +25,7 @@ Welcome to the gazelle-javaclient wiki!
 ```
 0                   10                    [seconds] 
 | . . . . . . . . . | . . . . . . . . . |
-r   r       r   r       r       r   r   r  
+r w r w r     r w r       r       r w r   (r=request,w=wait)  
 ```
 # The perfect match
 - A counter of nbRequest.
@@ -35,7 +35,7 @@ r   r       r   r       r       r   r   r
 ```
 0                   10                  20       [seconds]
 | . . . . . . . . . | . . . . . . . . . | . . .     heartbeat for scale
-              r r r   r r         r   
+              r r r   r r   w w w r              (r=request,w=wait) 
               | . . . . . . . . . |
               0                   10             [seconds]  
 ```
