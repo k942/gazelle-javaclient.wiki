@@ -35,7 +35,7 @@ r w r w r     r w r       r       r w r   (r=request,w=wait)
 ```
 0                   10                  20       [seconds]
 | . . . . . . . . . | . . . . . . . . . | . . .     heartbeat for scale
-              r r r   r r   w w w r              (r=request,w=wait) 
+              r r r   r r w w w w r              (r=request,w=wait) 
               | . . . . . . . . . |
               0                   10             [seconds]  
 ```
